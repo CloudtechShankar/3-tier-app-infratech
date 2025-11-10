@@ -1,4 +1,4 @@
-resource "aws_instance" "back" {
+resource "aws_instance" "backend" {
     ami = var.ami
     instance_type = var.instance-type
     key_name = var.key-name

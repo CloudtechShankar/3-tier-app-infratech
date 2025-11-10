@@ -1,7 +1,7 @@
 variable "rds-password" {
     description = "rds password"
     type = string
-    default = "shankar"
+    default = "shankar7895"
   
 }
 variable "rds-username" {
@@ -13,7 +13,7 @@ variable "rds-username" {
 variable "ami" {
     description = "ami"
     type = string
-    default = ""
+    default = "ami-0157af9aea2eef346"
   
 }
 variable "instance-type" {
